@@ -1,0 +1,14 @@
+# RSS Links
+
+<!-- rss-action:start -->
+- [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/?utm_source=github&utm_medium=pransh15&utm_campaign=rss-action) - 2026-12-21
+- [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/?utm_source=github&utm_medium=pransh15&utm_campaign=rss-action) - 2026-12-21
+- [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/?utm_source=github&utm_medium=pransh15&utm_campaign=rss-action) - 2026-12-18
+- [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/?utm_source=github&utm_medium=pransh15&utm_campaign=rss-action) - 2026-12-17
+- [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/?utm_source=github&utm_medium=pransh15&utm_campaign=rss-action) - 2026-12-16
+- [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/?utm_source=github&utm_medium=pransh15&utm_campaign=rss-action) - 2026-12-15
+- [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/?utm_source=github&utm_medium=pransh15&utm_campaign=rss-action) - 2026-12-10
+- [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/?utm_source=github&utm_medium=pransh15&utm_campaign=rss-action) - 2026-12-10
+- [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/?utm_source=github&utm_medium=pransh15&utm_campaign=rss-action) - 2026-12-09
+- [12 years of the GitHub Security Bug Bounty program](https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/?utm_source=github&utm_medium=pransh15&utm_campaign=rss-action) - 2026-12-09
+<!-- rss-action:end -->
